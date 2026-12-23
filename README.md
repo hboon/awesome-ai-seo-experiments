@@ -83,6 +83,7 @@ Entries marked **(ours)** are from that site or from our papers.
 
 - **(ours)** [We read how 13 AI visibility trackers say they measure. Two state a margin of error for their own score.](https://aiseolabnotes.com/notes/how-ai-visibility-trackers-measure/) - A reading of published methods, not an experiment; listed because scores are compared with it.
 - [Non-Determinism of "Deterministic" LLM Settings](https://arxiv.org/abs/2408.04667) ([code](https://github.com/breckbaldwin/llm-stability))
+- [Track whether ChatGPT Search recommends your tool for $0.0012 a check](https://getlinkbunny.com/articles/track-chatgpt-search-recommendations-dataforseo) ([data](https://getlinkbunny.com/downloads/dataforseo/chatgpt-search-first-picks.csv)) - One question asked once a day for 15 days, November 15 to 29, 2026. Using the labels in the article's table, the first pick changed in 11 of 14 day-to-day comparisons.
 
 ## Manipulation
 
